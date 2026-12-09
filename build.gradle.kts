@@ -106,7 +106,7 @@ dependencies {
   // Google-Provider
   implementation("com.google.api-client:google-api-client:2.9.3")
   implementation("com.google.oauth-client:google-oauth-client-jetty:1.39.0")
-  implementation("com.google.apis:google-api-services-calendar:v3-rev20261030-2.9.2")
+  implementation("com.google.apis:google-api-services-calendar:v3-rev20261030-2.9.3")
 
   // Datenbank
   runtimeOnly("com.mysql:mysql-connector-j")
